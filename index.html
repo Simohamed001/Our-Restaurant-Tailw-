@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en" class="selection:bg-main selection:text-white scroll-smooth">
+  <head>
+  <meta charset="UTF-8">
+  <meta name="description" content="This is my website">
+  <meta name="author" content="Mohamed Meknassi">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="output.css">
+  <!-- Logo  -->
+  <link rel="icon" href="imgs/Yellow_Neon_Pizza_Restaurant_Logo-removebg-preview.png">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <title> Our Restaurant (Tailwind) </title>
+  </head>
+  <body class="font-MainFont">
+    <!-- Start Header -->
+    <header class="pb-5 header-big relative head-filter w-full min-h-[70vh] bg-cover bg-center bg-[url(imgs/bg-pizza.png)] bg-fixed z-[1000] brightness-[111%]" style="text-shadow: white 0 0 4px ;" >
+      <nav class="lg:px-24 lg:pt-5 lg: px-3 pt-3 text-white min-h-[10vh] flex justify-between items-center absolute top-0 right-0 w-full ">
+        <img src="imgs/Yellow_Neon_Pizza_Restaurant_Logo-removebg-preview.png" class="w-[60px] lg:w-[115px]" alt="restaurant-logo">
+        <div>
+          <a href="#about" class="nav-a  ">About</a>
+          <a href="#special" class="nav-a">Special</a>
+          <a href="#menu" class="nav-a">Menu</a>
+          <a href="#contact" class="nav-a">Contact</a>
+        </div>
+      </nav>
+      <main class="lg:pt-[35vh] lg:px-64   text-white pt-[20vh] w-full h-[60vh] text-center px-[8px]">
+        <h1 class="lg:text-4xl  text-xl text-white font-extrabold">Welcome to <span class="text-main brightness-[1.1]" style="text-shadow: 1px 1px 4px #e15300;">"Our Restaurant"</span></h1>
+        <p class="lg:text-[16px] leading-7 w-[44%] mt-7 mb-7 lg:mb-10 text-[0.72rem] mx-auto">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ullam, illo vero! Aliquid laudantium </p>
+        <a href="#menu" class=" inline-block lg:scale-[1.15]   px-[21px] py-[12px] text-main brightness-[1.1] border border-white text-sm rounded-[19px] transition duration-1000 hover:bg-main hover:text-white " style="text-shadow: 1px 1px 4px #e15300;">see the menu</a>
+      </main>
+    </header>
+    <!-- End Header -->
+    
+    <!-- Start About -->
+    <div id="about" class="px-5  lg:h-[90vh] min-h-[85vh] py-7 lg:py-[76px] ">
+      <div class="about-heading text-center lg:space-y-3 space-y-1 mb-10 lg:mb-16">
+        <h2 class="lg:text-3xl  text-xl font-extrabold text-second ">Our Restaurant History</h2>
+        <p class="text-xs lg:font-bold  font-semibold text-main">More than 25+ years of experience</p>
+      </div>
+      <div class="lg:flex  main-about ">
+        <div class="about-content lg:pl-32 lg:w-[45%]">
+          <p class="lg:text-sm  text-xs text-second">Lorem ipsum dolor sit amet consectetur adipisicing elit. Excepturi delectus eius labore aut at voluptatem sunt qui aspernatur, rerum quasi nulla ipsa hic officia aliquam libero voluptatibus nemo enim dolorum exercitationem, commodi perferendis officiis iusto iure. A fugiat, molestiae, vel.  </p>
+          <p class="lg:text-sm  text-xs text-second">Lorem ipsum dolor sit amet consectetur adipisicing elit. Excepturi delectus eius labore aut at voluptatem sunt qui aspernatur. nulla ipsa hic officia aliquam libero voluptatibus nemo enim dolorum exercitationem, commodi perferendis officiis iusto iure. A fugiat, molestiae, vel.</p>
+          <button class="about-btn">LEARN MORE</button>
+        </div>
+        <img src="imgs/about_img.png" alt="" class="lg:mt-[-13px] w-[300px] lg:w-[375px]  mx-auto mt-10">
+      </div>
+    </div>
+    <!-- End About -->
+    
+    <!-- Start Special-->
+    <div id="special" class="lg:py-[76px] lg:px-12 px-6 text-center bg-[url(imgs/offer-background.jpg)] bg-cover bg-center min-h-[45vh] text-white py-7">
+      <div class="special-heading lg:space-y-3 lg:mb-14 space-y-1 mb-10">
+        <h2 class="lg:text-3xl text-xl text-main font-bold ">Our special offers</h2>
+        <p class="text-xs lg:font-bold font-semibold">More than 25+ years of experience</p>
+      </div>
+      <div class="main-special lg:flex lg:space-y-0 lg:space-x-10 space-y-16">
+        <div class="">
+          <img src="imgs/offer1.png" alt="" class="lg:w-[150px] w-[120px] mx-auto">
+          <h3 class="font-bold lg:text-2xl text-lg lg:my-2 my-1">Quattro Pasta</h3>
+          <p class="text-xs lg:text-sm lg:mb-2">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Deserunt, illo?</p>
+          <div class="prices space-x-0.5">
+            <span class="text-sm"><del>$55.00</del></span>
+            <span class="text-main font-extrabold text-lg">$18</span>
+          </div>
+        </div>
+
+        <div class="">
+          <img src="imgs/offer2.png" alt="" class="lg:w-[150px] w-[120px] mx-auto">
+          <h3 class="font-bold lg:text-2xl text-lg lg:my-2 my-1">Vegeterian Pasta</h3>
+          <p class="text-xs lg:text-sm lg:mb-2">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Deserunt, illo?</p>
+          <div class="prices space-x-0.5">
+            <span class="text-sm"><del>$55.00</del></span>
+            <span class="text-main font-extrabold text-lg">$18</span>
+          </div>
+        </div>
+
+        <div class="">
+          <img src="imgs/offer3.png" alt="" class= "lg:w-[150px] w-[120px] mx-auto">
+          <h3 class="font-bold lg:text-2xl text-lg lg:my-2 my-1">Gluten-Free Pasta </h3>
+          <p class="text-xs lg:text-sm lg:mb-2">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Deserunt, illo?</p>
+          <div class="prices space-x-0.5">
+            <span class="text-sm"><del>$55.00</del></span>
+            <span class="text-main font-extrabold text-lg">$18</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- End Special -->
+
+    <!-- Start Menu -->
+    <div id="menu" class="lg:py-[76px] py-5 px-5 flex flex-col items-center">
+      <div class="menu-heading lg:space-y-4 space-y-2 mb-16 text-center">
+        <h2 class="lg:text-3xl  text-second text-xl font-extrabold">Our special menu</h2>
+        <p class="lg:font-bold text-xs text-second font-semibold">Lorem ipsum dolor sit amet consectetur.</p>
+      </div>
+      <div class="main-menu min-h-[100vh] lg:flex lg:px-20 lg:space-y-0 flex-wrap space-y-10">
+        <div class=" recipe flex text-[9px] mx-auto items-center justify-center space-x-3.5">
+        <img src="imgs/food1.png" alt="" class=" w-[45px] h-[45px]">
+          <div class="info-recipe">
+            <div class="heading-recipe flex justify-between text-center">
+              <h3 class="text-xs font-extrabold text-second">LASAL CHEESE</h3>
+              <p class="text-main text-xs font-bold">$18.00</p>
+            </div>
+            <hr class="bg-red-900 my-1">
+            <p class="text-second">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Perspiciatis, reprehenderit!</p>
+          </div>
+        </div>
+
+        <div class=" recipe flex text-[9px] mx-auto items-center justify-center space-x-3.5">
+        <img src="imgs/food2.png" alt="" class="w-[45px] h-[45px]">
+          <div class="info-recipe">
+            <div class="heading-recipe flex justify-between text-center">
+              <h3 class="text-xs font-extrabold text-second">JUMBO CRAB SHRIMP</h3>
+              <p class="text-main text-xs font-bold">$24.00</p>
+            </div>
+            <hr class="bg-red-900 my-1">
+            <p class="text-second">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Perspiciatis, reprehenderit!</p>
+          </div>
+        </div>
+
+        <div class=" recipe flex text-[9px] mx-auto items-center justify-center space-x-3.5">
+          <img src="imgs/food3.png" alt="" class="w-[45px] h-[45px]">
+            <div class="info-recipe">
+              <div class="heading-recipe flex justify-between text-center">
+                <h3 class="text-xs font-extrabold text-second">KOKTAIL JUICE</h3>
+                <p class="text-main text-xs font-bold">$12.00</p>
+              </div>
+              <hr class="bg-red-900 my-1">
+              <p class="text-second">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Perspiciatis, reprehenderit!</p>
+            </div>
+          </div>
+
+        <div class=" recipe flex text-[9px] mx-auto items-center justify-center space-x-3.5">
+        <img src="imgs/food4.png" alt="" class="w-[45px] h-[45px]">
+          <div class="info-recipe">
+            <div class="heading-recipe flex justify-between text-center">
+              <h3 class="text-xs font-extrabold text-second">CAPO STEAK</h3>
+              <p class="text-main text-xs font-bold">$60.00</p>
+            </div>
+            <hr class="bg-red-900 my-1">
+            <p class="text-second">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Perspiciatis, reprehenderit!</p>
+          </div>
+        </div>
+
+        <div class=" recipe flex text-[9px] mx-auto items-center justify-center space-x-3.5">
+          <img src="imgs/food5.png" alt="" class="w-[45px] h-[45px]">
+            <div class="info-recipe">
+              <div class="heading-recipe flex justify-between text-center">
+                <h3 class="text-xs font-extrabold text-second">ORGANIC FRUIT SALAD</h3>
+                <p class="text-main text-xs font-bold">$8.00</p>
+              </div>
+              <hr class="bg-red-900 my-1">
+              <p class="text-second">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Perspiciatis, reprehenderit!</p>
+            </div>
+        </div>
+
+        <div class=" recipe flex text-[9px] mx-auto items-center justify-center space-x-3.5">
+            <img src="imgs/food6.png" alt="" class="w-[45px] h-[45px]">
+              <div class="info-recipe">
+                <div class="heading-recipe flex justify-between text-center">
+                  <h3 class="text-xs font-extrabold text-second">CHEESE PIZZA</h3>
+                  <p class="text-main text-xs font-bold">$18.00</p>
+                </div>
+                <hr class="bg-red-900 my-1">
+                <p class="text-second">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Perspiciatis, reprehenderit!</p>
+              </div>
+        </div>
+
+        <div class=" recipe rounded-full flex text-[9px] mx-auto items-center justify-center space-x-3.5">
+              <img src="imgs/food7.jpeg" alt="" class="w-[45px] h-[45px] rounded-full">
+                <div class="info-recipe">
+                  <div class="heading-recipe flex justify-between text-center">
+                    <h3 class="text-xs font-extrabold text-second">KOFTA MEAT</h3>
+                    <p class="text-main text-xs font-bold">$40.00</p>
+                  </div>
+                  <hr class="bg-red-900 my-1">
+                  <p class="text-second">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Perspiciatis, reprehenderit!</p>
+                </div>
+        </div>
+
+        <div class=" recipe rounded-full flex text-[9px] mx-auto items-center justify-center space-x-3.5">
+                <img src="imgs/food8.jpeg" alt="" class="w-[45px] h-[45px] rounded-full">
+                  <div class="info-recipe">
+                    <div class="heading-recipe flex justify-between text-center">
+                      <h3 class="text-xs font-extrabold text-second">SPANISH PIES</h3>
+                      <p class="text-main text-xs font-bold">$14.00</p>
+                    </div>
+                    <hr class="bg-red-900 my-1">
+                    <p class="text-second">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Perspiciatis, reprehenderit!</p>
+                  </div>
+        </div>
+
+        <div class="recipe rounded-full flex text-[9px] mx-auto items-center justify-center space-x-3.5">
+                  <img src="imgs/food9.jpeg" alt="" class="w-[45px] h-[45px] rounded-full">
+                    <div class="info-recipe">
+                      <div class="heading-recipe flex justify-between text-center">
+                        <h3 class="text-xs font-extrabold text-second">CHEESE TOST</h3>
+                        <p class="text-main text-xs font-bold">$6.00</p>
+                      </div>
+                      <hr class="bg-red-900 my-1">
+                      <p class="text-second">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Perspiciatis, reprehenderit!</p>
+                    </div>
+        </div>
+
+        <div class="recipe rounded-full flex text-[9px] mx-auto items-center justify-center space-x-3.5">
+                    <img src="imgs/food10.jpeg" alt="" class="w-[45px] h-[45px] rounded-full">
+                      <div class="info-recipe">
+                        <div class="heading-recipe flex justify-between text-center">
+                          <h3 class="text-xs font-extrabold text-second">FRUIT SALAD</h3>
+                          <p class="text-main text-xs font-bold">$14.00</p>
+                        </div>
+                        <hr class="bg-red-900 my-1">
+                        <p class="text-second">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Perspiciatis, reprehenderit!</p>
+                      </div>
+        </div>
+
+        <div class="recipe rounded-full flex text-[9px] mx-auto items-center justify-center space-x-3.5">
+                      <img src="imgs/food11.jpeg" alt="" class="w-[45px] h-[45px] rounded-full">
+                        <div class="info-recipe">
+                          <div class="heading-recipe flex justify-between text-center">
+                            <h3 class="text-xs font-extrabold text-second">CHICKEN SHAWARMA</h3>
+                            <p class="text-main text-xs font-bold">$20.00</p>
+                          </div>
+                          <hr class="bg-red-900 my-1">
+                          <p class="text-second">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Perspiciatis, reprehenderit!</p>
+                        </div>
+        </div>
+
+        <div class="recipe rounded-full flex text-[9px] mx-auto items-center justify-center space-x-3.5">
+                        <img src="imgs/food12.jpeg" alt="" class="w-[45px] h-[45px] rounded-full">
+                          <div class="info-recipe">
+                            <div class="heading-recipe flex justify-between text-center">
+                              <h3 class="text-xs font-extrabold text-second">MEGA CHEESE PIZZA</h3>
+                              <p class="text-main text-xs font-bold">$30.00</p>
+                            </div>
+                            <hr class="bg-red-900 my-1">
+                            <p class="text-second">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Perspiciatis, reprehenderit!</p>
+                          </div>
+        </div>
+      </div>
+      <button class=" menu-btn"> Explore full menu </button>
+    </div>
+    <!-- End Menu -->
+
+    <!-- Start Daytime -->
+    <div class="daytime bg-fixed bg-[url(imgs/daytime_bg.jpg)] justify-evenly items-center bg-cover lg:flex lg:space-y-0 lg:h-[50vh] bg-center bg-no-repeat py-7 space-y-12">
+      <div class="time  space-y-2 text-white flex flex-col justify-center items-center ">
+        <img src="imgs/breckfastIcon.png" class="w-[75px]">
+        <h3 class="lg:text-[26px] text-2xl font-extrabold ">Breakfast</h3>
+        <p class="font-bold"> 8:00 am to 10:00 am </p>
+      </div>
+      <div class="time space-y-2 text-white flex flex-col justify-center items-center ">
+        <img src="imgs/lunchIcon.png" class="w-[75px]">
+        <h3 class="text-2xl font-extrabold ">Lunch</h3>
+        <p class="font-bold"> 4:00 pm to 7:00 pm </p>
+      </div>
+      <div class="time lg:!mt-[10px] space-y-2 text-white flex flex-col justify-center items-center ">
+        <img src="imgs/dinnerIcon.png" class="w-[75px]">
+        <h3 class="text-2xl font-extrabold ">Dinner</h3>
+        <p class="font-bold"> 9:00 pm to 12:00 am </p>
+      </div>
+      <div class="time lg:!mb-[15px] space-y-2 text-white flex flex-col justify-center items-center ">
+        <img src="imgs/dessertIcon.png" class="lg:scale-[0.9] w-[75px]">
+        <h3 class="text-2xl font-extrabold ">Dessert</h3>
+        <p class="font-bold"> All day </p>
+      </div>
+    </div>
+    <!-- End Daytime -->
+
+    <!-- Start Gallery -->
+    <div class="gallery flex justify-evenly items-center bg-cover bg-center flex-col min-h-[100vh] py-7 bg-[url(imgs/offer-background.jpg)]">
+      <h2 class="text-xl lg:text-3xl font-extrabold text-[37px] text-white p-10 text-center">Our food gallery</h2>
+      
+      <div class="main-gallery flex justify-center items-center flex-wrap w-full">
+                  
+        <img src="imgs/gallery1.jpeg" alt="" class="gallery-img">
+        <img src="imgs/gallery2.jpeg" alt="" class="gallery-img">
+        <img src="imgs/gallery3.jpeg" alt="" class="gallery-img">
+        <img src="imgs/gallery4.jpeg" alt="" class="gallery-img">
+        <img src="imgs/gallery5.jpeg" alt="" class="gallery-img">
+        <img src="imgs/gallery6.jpeg" alt="" class="gallery-img">
+    
+      </div>
+    </div>
+    
+    <!-- End Gallery -->
+
+    <!-- Start Contact -->
+    <div id="contact" class="lg:h-[100vh] py-7 px-5 lg:flex justify-evenly items-center">
+      <div class="contact-info lg:scale-[1.4] mb-16 lg:mx-0 lg:mb-0 mx-auto flex flex-col items-center">
+        <div class="info mb-6 ">
+          <h3 class="text-second text-xl font-extrabold mb-5 ml-[5px] ">ADDRESS</h3>
+          <div class="flex mb-2 items-center">
+            <i class="fa-solid fa-location-dot text-main"></i>
+            <p class="text-xs ml-2 text-second ">Fathia Cafe, Street of Rabat</p>
+          </div>
+          <div class="flex mb-2 items-center">
+            <i class="fa-solid fa-phone text-main"></i>
+            <p class="text-xs ml-2 text-second">Phone +21261475114</p>
+          </div>
+          <div class="flex mb-2 items-center">
+            <i class="fa-regular fa-envelope text-main"></i>
+            <p class="text-xs ml-2 text-second">support@OurRestaurant.com</p>
+          </div>
+        </div>
+        <div class="info mb-6">
+          <h3 class="text-xl text-second font-extrabold mb-5 ml-[5px]">Working Hours</h3>
+          <p class="text-xs text-second mb-2">8:00 am to 11:00 pm on Weekdays</p>
+          <p class="text-xs text-second ">10:00 am to 12:00 pm on Weekends</p>
+        </div>
+        <div class="info w-[192px]">
+          <h3 class="text-xl text-second font-extrabold mb-5 ml-[5px] ">Follow Us</h3>
+          <div class="flex space-x-2">
+            <button class="text-white bg-second w-fit px-1 py-0.5 rounded-full hover:bg-main hover:scale-[1.2] transition duration-400"><i class="fa-brands fa-facebook-f"></i></button>
+            <button class="text-white bg-second w-fit px-1 py-0.5 rounded-full hover:bg-main hover:scale-[1.2] transition duration-400"><i class="fa-brands fa-twitter"></i></button>
+            <button class="text-white bg-second w-fit px-1 py-0.5 rounded-full hover:bg-main hover:scale-[1.2] transition duration-400"><i class="fa-brands fa-instagram"></i></button>
+          </div>
+        </div>
+      </div>
+      <form action="" class="lg:scale-[1.4] flex flex-col justify-center items-center" name="contact-form">
+        <input type="text" name="" id="" class="inp " placeholder="Full Name" required>
+        <input type="email" name="" id=""  class="inp" placeholder="Email Address" required>
+        <input type="text" name="" id="" class="inp" placeholder="Subject" required>
+        <textarea name="" id="" rows="3"class="inp " placeholder="Message" required></textarea>
+        <button type="submit" class="py-2 px-4 mt-5 bg-main text-white rounded-xl hover:bg-transparent transition duration-500 hover:text-second hover:border border-second hover:scale-[1.05]"> Send Message</button>
+      </form>
+    </div>
+    <!-- End Contact -->
+
+    <!-- Start Footer -->
+    <footer class="w-full text-sm bg-second min-h-[7vh] text-white text-center py-1 flex justify-center items-center ">
+      <p class="lg:text-lg">Copyright <i class="fa-regular fa-copyright"></i> 2025 All Rights Reserved | Made by <span class="text-main cursor-pointer font-extrabold ">SIMOHAMED MEKNASSI</span></p>
+    </footer>
+  </body>  
+</html>
